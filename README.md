@@ -1,112 +1,34 @@
-franklynifeanyichukwu
-Nexa-Valuation-Engine-
-Repository navigation
-Code
-Issues
-Pull requests
-Nexa-Valuation-Engine-
-/README (2).md
-franklynifeanyichukwu
-franklynifeanyichukwu
-1 minute ago
-166 lines (117 loc) · 4.18 KB
-
-Preview
-
-Code
-
-Blame
-Laptop Price AI -- Used Laptop Price Prediction
-A machine-learning web application that estimates the selling price of a used laptop from its RAM, storage capacity, and age. The project uses a scikit-learn preprocessing and regression pipeline and a responsive Streamlit interface.
-
-Project preview
-The application provides: - A laptop price estimator with controls for RAM, storage, and device age. - A prediction display in Nigerian naira (₦). - A CSV download of the latest estimate. - An About the Model page and model availability status. - A custom red, white, and charcoal interface.
-
-How it works
-Enter the laptop's RAM, storage capacity, and age.
-Select Generate price estimate.
-The saved machine-learning pipeline processes the input and predicts a price.
-The app displays the estimate in naira and lets you download the result as a CSV file.
-Model inputs
-Feature Description
-
-ram_gb Installed RAM in gigabytes storage_gb Storage capacity in gigabytes age_years Laptop age in years
-
-The model predicts price in thousands of naira. The application converts the prediction to naira for display.
-
-Technology stack
-Python
-Streamlit
-pandas
-NumPy
-scikit-learn
-joblib
-Repository structure
-laptop-price-ai/
-├── app.py
-├── laptop_price_model.joblib
-├── requirements_app.txt
-└── README.md
-If you also upload your training notebook or prediction script, add them to this structure and update the list above.
-
-Run the application locally
-1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
-Replace the URL with your own GitHub repository URL.
-
-2. Create and activate a virtual environment (recommended)
-Windows
-
-python -m venv .venv
-.venv\Scripts\activate
-macOS / Linux
-
-python3 -m venv .venv
-source .venv/bin/activate
-3. Install dependencies
-pip install -r requirements_app.txt
-4. Start the Streamlit app
-streamlit run app.py
-Streamlit will provide a local address, usually:
-
-http://localhost:8501
-Open that address in your browser.
-
-Deploy on Streamlit Community Cloud
-Push the project files to a GitHub repository.
-Sign in to Streamlit Community Cloud.
-Choose Create app and connect your GitHub account.
-Select your repository, branch, and app.py as the main file.
-Deploy the app.
-Make sure laptop_price_model.joblib is included in the repository and is in the same directory as app.py, because the app loads the model from that location.
-
-Important note about the model
-The model was developed using synthetic/example data. Its predictions are useful for demonstrating the machine-learning workflow, but they should not be treated as verified market valuations. For reliable real-world use, train and evaluate the pipeline using a representative dataset of actual laptop sales, including relevant details such as brand, model, processor, condition, and location where available.
-
-Predictions may be inaccurate for devices or specifications that are not well represented in the training data.
-
-Troubleshooting
-The app says the model file is missing
-
-Check that laptop_price_model.joblib is in the same folder as app.py.
-Check that the filename and spelling match exactly.
-A dependency cannot be imported
-
-pip install -r requirements_app.txt
-The Streamlit command is not recognised
-
-Try:
-
-python -m streamlit run app.py
-Future improvements
-Train with a larger real-world laptop sales dataset.
-Add brand, processor, graphics, condition, and screen-size features.
-Compare regression algorithms and report evaluation metrics.
-Add input validation and prediction confidence or uncertainty information.
-Track model versions and retraining dates.
+NexaValuation Engine
+Intelligent Laptop Valuation Platform
+NexaValuation Engine is a machine-learning application designed to estimate the resale value of used laptops. It analyses key device specifications to produce a price estimate through a simple, modern web interface.
+Project Overview
+Buying or selling a used laptop can be difficult when there is uncertainty about its value. NexaValuation Engine provides an accessible way to estimate a laptop's price using three key details: RAM, storage capacity, and device age.
+The project demonstrates how machine learning can support practical pricing decisions through an easy-to-use application.
+Key Features
+AI-powered price estimation: Generates an estimated laptop resale value from device specifications.
+Specification-based predictions: Uses RAM, storage capacity, and laptop age as model inputs.
+Simple user experience: Provides a clean, responsive interface for entering device information and viewing results.
+Instant results: Displays the estimated value in Nigerian naira.
+Downloadable results: Allows users to download an individual estimate as a CSV file.
+Integrated machine-learning pipeline: Uses a saved model pipeline that includes preprocessing and regression.
+Technology
+The project is built with Python and uses Streamlit for the web interface, alongside widely used data science and machine-learning libraries.
+How It Works
+Users enter the laptop's RAM, storage capacity, and age. The application sends these details through the trained machine-learning pipeline, which returns an estimated price. The result is presented in Nigerian naira and can be downloaded for reference.
+Project Purpose
+This project was developed to demonstrate an end-to-end machine-learning workflow, from data preprocessing and model training to saving a trained model and making predictions through a web application.
+It also provides a foundation for future improvements, including richer device specifications and training with real-world sales data.
+Model Information and Limitations
+The current model was trained using synthetic/example data. Its predictions are intended for demonstration and learning purposes and should not be treated as verified market prices or professional valuations.
+Prediction quality will depend on the quality, size, and representativeness of the training data. A future production version should be trained and evaluated using reliable records of actual laptop sales.
+Future Development
+Planned opportunities for improvement include:
+Incorporating laptop brand and model.
+Including processor, graphics, screen size, and device condition.
+Training and evaluating the model with real-world sales data.
+Comparing multiple machine-learning algorithms.
+Improving model monitoring and prediction reliability.
 Author
-Created as a machine-learning and deployment project.
-
-If you use or build on this project, feel free to ⭐ the repository.
-
+Franklin Ifeanyichukwu
+Developed as a machine-learning and application deployment project.
+NexaValuation Engine --- Turning device data into informed price estimates.
